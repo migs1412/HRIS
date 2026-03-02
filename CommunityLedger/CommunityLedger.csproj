@@ -1,0 +1,117 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>94be0055-53e1-4e40-a213-2a614f37518a</UserSecretsId>
+    <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="client\src\apiClient.ts" />
+    <None Remove="client\src\api\accessApi.ts" />
+    <None Remove="client\src\api\adminAccessApi.ts" />
+    <None Remove="client\src\api\developerOptionApi.ts" />
+    <None Remove="client\src\api\developersApi.ts" />
+    <None Remove="client\src\api\employeeMasterlistApi.ts" />
+    <None Remove="client\src\api\employeesApi.ts" />
+    <None Remove="client\src\api\sitesApi.ts" />
+    <None Remove="client\src\api\userDevelopersApi.ts" />
+    <None Remove="client\src\components\layout\Layout.tsx" />
+    <None Remove="client\src\components\layout\Sidebar.tsx" />
+    <None Remove="client\src\components\modals\ConfirmModal.tsx" />
+    <None Remove="client\src\components\modals\DeveloperAssignUsersModal.tsx" />
+    <None Remove="client\src\components\modals\DeveloperModal.tsx" />
+    <None Remove="client\src\components\modals\EmployeeModal.tsx" />
+    <None Remove="client\src\components\modals\SiteModal.tsx" />
+    <None Remove="client\src\hooks\useModuleAccess.ts" />
+    <None Remove="client\src\pages\dashboard\Index.tsx" />
+    <None Remove="client\src\pages\employeeMasterlist\EmployeeMasterlist.tsx" />
+    <None Remove="client\src\pages\employeeMasterlist\EmployeeMasterlistForm.tsx" />
+    <None Remove="client\src\pages\employeeMasterlist\tabs\BasicInfoTab.tsx" />
+    <None Remove="client\src\pages\employeeMasterlist\tabs\CompensationTab.tsx" />
+    <None Remove="client\src\pages\employeeMasterlist\tabs\DocumentsTab.tsx" />
+    <None Remove="client\src\pages\employeeMasterlist\tabs\GovernmentTab.tsx" />
+    <None Remove="client\src\pages\employeeMasterlist\tabs\MasterTab.tsx" />
+    <None Remove="client\src\pages\employeeMasterlist\tabs\SalaryHistoryTab.tsx" />
+    <None Remove="client\src\pages\employeeMasterlist\tabs\ui.ts" />
+    <None Remove="client\src\pages\employeeMasterlist\tabs\UserAccountTab.tsx" />
+    <None Remove="client\src\pages\login\AuthPage.tsx" />
+    <None Remove="client\src\pages\maintenance\Developers.tsx" />
+    <None Remove="client\src\pages\maintenance\Employees.tsx" />
+    <None Remove="client\src\pages\maintenance\RoleManage.tsx" />
+    <None Remove="client\src\pages\maintenance\Roles.tsx" />
+    <None Remove="client\src\pages\maintenance\RolesAccess.tsx" />
+    <None Remove="client\src\pages\maintenance\Sites.tsx" />
+    <None Remove="client\src\pages\maintenance\Units.tsx" />
+    <None Remove="client\src\types\developer.ts" />
+    <None Remove="client\src\types\employees.ts" />
+    <None Remove="client\src\types\employeesMasterlist.ts" />
+    <None Remove="client\src\types\navigation.ts" />
+    <None Remove="client\src\types\sites.tsx" />
+    <None Remove="client\src\types\systemModule.ts" />
+    <None Remove="client\src\types\userDevelopers.ts" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.ApiAuthorization.IdentityServer" Version="7.0.20" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="8.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.21.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <TypeScriptCompile Include="client\src\apiClient.ts" />
+    <TypeScriptCompile Include="client\src\api\accessApi.ts" />
+    <TypeScriptCompile Include="client\src\api\adminAccessApi.ts" />
+    <TypeScriptCompile Include="client\src\api\developerOptionApi.ts" />
+    <TypeScriptCompile Include="client\src\api\developersApi.ts" />
+    <TypeScriptCompile Include="client\src\api\employeeMasterlistApi.ts" />
+    <TypeScriptCompile Include="client\src\api\employeesApi.ts" />
+    <TypeScriptCompile Include="client\src\api\sitesApi.ts" />
+    <TypeScriptCompile Include="client\src\api\userDevelopersApi.ts" />
+    <TypeScriptCompile Include="client\src\components\layout\Layout.tsx" />
+    <TypeScriptCompile Include="client\src\components\layout\Sidebar.tsx" />
+    <TypeScriptCompile Include="client\src\components\modals\ConfirmModal.tsx" />
+    <TypeScriptCompile Include="client\src\components\modals\DeveloperAssignUsersModal.tsx" />
+    <TypeScriptCompile Include="client\src\components\modals\DeveloperModal.tsx" />
+    <TypeScriptCompile Include="client\src\components\modals\EmployeeModal.tsx" />
+    <TypeScriptCompile Include="client\src\components\modals\SiteModal.tsx" />
+    <TypeScriptCompile Include="client\src\hooks\useModuleAccess.ts" />
+    <TypeScriptCompile Include="client\src\pages\dashboard\Index.tsx" />
+    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\EmployeeMasterlist.tsx" />
+    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\EmployeeMasterlistForm.tsx" />
+    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\tabs\BasicInfoTab.tsx" />
+    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\tabs\CompensationTab.tsx" />
+    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\tabs\DocumentsTab.tsx" />
+    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\tabs\GovernmentTab.tsx" />
+    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\tabs\MasterTab.tsx" />
+    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\tabs\SalaryHistoryTab.tsx" />
+    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\tabs\ui.ts" />
+    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\tabs\UserAccountTab.tsx" />
+    <TypeScriptCompile Include="client\src\pages\login\AuthPage.tsx" />
+    <TypeScriptCompile Include="client\src\pages\maintenance\Developers.tsx" />
+    <TypeScriptCompile Include="client\src\pages\maintenance\Employees.tsx" />
+    <TypeScriptCompile Include="client\src\pages\maintenance\RoleManage.tsx" />
+    <TypeScriptCompile Include="client\src\pages\maintenance\Roles.tsx" />
+    <TypeScriptCompile Include="client\src\pages\maintenance\RolesAccess.tsx" />
+    <TypeScriptCompile Include="client\src\pages\maintenance\Sites.tsx" />
+    <TypeScriptCompile Include="client\src\pages\maintenance\Units.tsx" />
+    <TypeScriptCompile Include="client\src\types\developer.ts" />
+    <TypeScriptCompile Include="client\src\types\employees.ts" />
+    <TypeScriptCompile Include="client\src\types\employeesMasterlist.ts" />
+    <TypeScriptCompile Include="client\src\types\role.ts" />
+    <TypeScriptCompile Include="client\src\types\navigation.ts" />
+    <TypeScriptCompile Include="client\src\types\sites.tsx" />
+    <TypeScriptCompile Include="client\src\types\systemModule.ts" />
+    <TypeScriptCompile Include="client\src\types\userDevelopers.ts" />
+  </ItemGroup>
+
+</Project>

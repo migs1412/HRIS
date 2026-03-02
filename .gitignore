@@ -1,0 +1,41 @@
+############################
+# Visual Studio
+############################
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+############################
+# ASP.NET Core
+############################
+appsettings.Development.json
+*.db
+*.sqlite
+
+############################
+# Node / React / Vite
+############################
+client/node_modules/
+client/dist/
+node_modules/
+dist/
+
+############################
+# Logs
+############################
+*.log
+npm-debug.log*
+
+############################
+# Environment
+############################
+.env
+.env.local
+
+############################
+# OS Files
+############################
+.DS_Store
+Thumbs.db
