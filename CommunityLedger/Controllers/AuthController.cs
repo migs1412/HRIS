@@ -179,5 +179,15 @@ namespace CommunityLedger.Controllers
                 username = User.Identity?.Name
             });
         }
+        [HttpGet("machine-id")]
+        public IActionResult GetMachineId()
+        {
+            var machineId = MachineService.GetMachineId();
+
+            return Ok(new
+            {
+                machineId
+            });
+        }
     }
 }

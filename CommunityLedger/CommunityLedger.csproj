@@ -10,48 +10,32 @@
 
   <ItemGroup>
     <None Remove="client\src\apiClient.ts" />
-    <None Remove="client\src\api\accessApi.ts" />
-    <None Remove="client\src\api\adminAccessApi.ts" />
-    <None Remove="client\src\api\developerOptionApi.ts" />
-    <None Remove="client\src\api\developersApi.ts" />
-    <None Remove="client\src\api\employeeMasterlistApi.ts" />
-    <None Remove="client\src\api\employeesApi.ts" />
-    <None Remove="client\src\api\sitesApi.ts" />
-    <None Remove="client\src\api\userDevelopersApi.ts" />
+    <None Remove="client\src\api\companiesApi.ts" />
+    <None Remove="client\src\api\rolesApi.ts" />
+    <None Remove="client\src\components\common\Confirm.tsx" />
+    <None Remove="client\src\components\common\Pagination.tsx" />
+    <None Remove="client\src\components\companies\CompanyFormCard.tsx" />
+    <None Remove="client\src\components\companies\CompanyModal.tsx" />
+    <None Remove="client\src\components\companies\CompanyTable.tsx" />
     <None Remove="client\src\components\layout\Layout.tsx" />
+    <None Remove="client\src\components\layout\Requests.tsx" />
     <None Remove="client\src\components\layout\Sidebar.tsx" />
-    <None Remove="client\src\components\modals\ConfirmModal.tsx" />
-    <None Remove="client\src\components\modals\DeveloperAssignUsersModal.tsx" />
-    <None Remove="client\src\components\modals\DeveloperModal.tsx" />
-    <None Remove="client\src\components\modals\EmployeeModal.tsx" />
-    <None Remove="client\src\components\modals\SiteModal.tsx" />
-    <None Remove="client\src\hooks\useModuleAccess.ts" />
-    <None Remove="client\src\pages\dashboard\Index.tsx" />
-    <None Remove="client\src\pages\employeeMasterlist\EmployeeMasterlist.tsx" />
-    <None Remove="client\src\pages\employeeMasterlist\EmployeeMasterlistForm.tsx" />
-    <None Remove="client\src\pages\employeeMasterlist\tabs\BasicInfoTab.tsx" />
-    <None Remove="client\src\pages\employeeMasterlist\tabs\CompensationTab.tsx" />
-    <None Remove="client\src\pages\employeeMasterlist\tabs\DocumentsTab.tsx" />
-    <None Remove="client\src\pages\employeeMasterlist\tabs\GovernmentTab.tsx" />
-    <None Remove="client\src\pages\employeeMasterlist\tabs\MasterTab.tsx" />
-    <None Remove="client\src\pages\employeeMasterlist\tabs\SalaryHistoryTab.tsx" />
-    <None Remove="client\src\pages\employeeMasterlist\tabs\ui.ts" />
-    <None Remove="client\src\pages\employeeMasterlist\tabs\UserAccountTab.tsx" />
+    <None Remove="client\src\components\roles\RoleClaimsMatrix.tsx" />
+    <None Remove="client\src\components\roles\RoleFormCard.tsx" />
+    <None Remove="client\src\components\roles\RoleModal.tsx" />
+    <None Remove="client\src\components\roles\RolesTable.tsx" />
+    <None Remove="client\src\components\systemmodules\SystemModuleModal.tsx" />
+    <None Remove="client\src\components\systemmodules\SystemModulesTable.tsx" />
+    <None Remove="client\src\pages\home\Home.tsx" />
     <None Remove="client\src\pages\login\AuthPage.tsx" />
-    <None Remove="client\src\pages\maintenance\Developers.tsx" />
-    <None Remove="client\src\pages\maintenance\Employees.tsx" />
-    <None Remove="client\src\pages\maintenance\RoleManage.tsx" />
-    <None Remove="client\src\pages\maintenance\Roles.tsx" />
-    <None Remove="client\src\pages\maintenance\RolesAccess.tsx" />
-    <None Remove="client\src\pages\maintenance\Sites.tsx" />
-    <None Remove="client\src\pages\maintenance\Units.tsx" />
-    <None Remove="client\src\types\developer.ts" />
-    <None Remove="client\src\types\employees.ts" />
-    <None Remove="client\src\types\employeesMasterlist.ts" />
+    <None Remove="client\src\pages\settings\CompaniesPage.tsx" />
+    <None Remove="client\src\pages\settings\RolesPage.tsx" />
+    <None Remove="client\src\pages\settings\SystemModulesPage.tsx" />
+    <None Remove="client\src\types\company.ts" />
     <None Remove="client\src\types\navigation.ts" />
-    <None Remove="client\src\types\sites.tsx" />
-    <None Remove="client\src\types\systemModule.ts" />
-    <None Remove="client\src\types\userDevelopers.ts" />
+    <None Remove="client\src\types\PagedResult.ts" />
+    <None Remove="client\src\types\role.ts" />
+    <None Remove="client\src\types\systemmodule.ts" />
   </ItemGroup>
 
   <ItemGroup>
@@ -69,49 +53,42 @@
 
   <ItemGroup>
     <TypeScriptCompile Include="client\src\apiClient.ts" />
-    <TypeScriptCompile Include="client\src\api\accessApi.ts" />
-    <TypeScriptCompile Include="client\src\api\adminAccessApi.ts" />
-    <TypeScriptCompile Include="client\src\api\developerOptionApi.ts" />
-    <TypeScriptCompile Include="client\src\api\developersApi.ts" />
-    <TypeScriptCompile Include="client\src\api\employeeMasterlistApi.ts" />
-    <TypeScriptCompile Include="client\src\api\employeesApi.ts" />
-    <TypeScriptCompile Include="client\src\api\sitesApi.ts" />
-    <TypeScriptCompile Include="client\src\api\userDevelopersApi.ts" />
+    <TypeScriptCompile Include="client\src\api\companiesApi.ts" />
+    <TypeScriptCompile Include="client\src\api\rolesApi.ts" />
+    <TypeScriptCompile Include="client\src\api\systemModulesApi.ts" />
+    <TypeScriptCompile Include="client\src\components\common\Confirm.tsx" />
+    <TypeScriptCompile Include="client\src\components\common\Pagination.tsx" />
+    <TypeScriptCompile Include="client\src\components\companies\CompanyFormCard.tsx" />
+    <TypeScriptCompile Include="client\src\components\companies\CompanyModal.tsx" />
+    <TypeScriptCompile Include="client\src\components\companies\CompanyTable.tsx" />
     <TypeScriptCompile Include="client\src\components\layout\Layout.tsx" />
+    <TypeScriptCompile Include="client\src\components\layout\Requests.tsx" />
     <TypeScriptCompile Include="client\src\components\layout\Sidebar.tsx" />
-    <TypeScriptCompile Include="client\src\components\modals\ConfirmModal.tsx" />
-    <TypeScriptCompile Include="client\src\components\modals\DeveloperAssignUsersModal.tsx" />
-    <TypeScriptCompile Include="client\src\components\modals\DeveloperModal.tsx" />
-    <TypeScriptCompile Include="client\src\components\modals\EmployeeModal.tsx" />
-    <TypeScriptCompile Include="client\src\components\modals\SiteModal.tsx" />
-    <TypeScriptCompile Include="client\src\hooks\useModuleAccess.ts" />
-    <TypeScriptCompile Include="client\src\pages\dashboard\Index.tsx" />
-    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\EmployeeMasterlist.tsx" />
-    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\EmployeeMasterlistForm.tsx" />
-    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\tabs\BasicInfoTab.tsx" />
-    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\tabs\CompensationTab.tsx" />
-    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\tabs\DocumentsTab.tsx" />
-    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\tabs\GovernmentTab.tsx" />
-    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\tabs\MasterTab.tsx" />
-    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\tabs\SalaryHistoryTab.tsx" />
-    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\tabs\ui.ts" />
-    <TypeScriptCompile Include="client\src\pages\employeeMasterlist\tabs\UserAccountTab.tsx" />
+    <TypeScriptCompile Include="client\src\components\roles\RoleClaimsMatrix.tsx" />
+    <TypeScriptCompile Include="client\src\components\roles\RoleFormCard.tsx" />
+    <TypeScriptCompile Include="client\src\components\roles\RoleModal.tsx" />
+    <TypeScriptCompile Include="client\src\components\roles\RolesTable.tsx" />
+    <TypeScriptCompile Include="client\src\components\systemmodules\SystemModuleModal.tsx" />
+    <TypeScriptCompile Include="client\src\components\systemmodules\SystemModulesTable.tsx" />
+    <TypeScriptCompile Include="client\src\pages\home\Home.tsx" />
     <TypeScriptCompile Include="client\src\pages\login\AuthPage.tsx" />
-    <TypeScriptCompile Include="client\src\pages\maintenance\Developers.tsx" />
-    <TypeScriptCompile Include="client\src\pages\maintenance\Employees.tsx" />
-    <TypeScriptCompile Include="client\src\pages\maintenance\RoleManage.tsx" />
-    <TypeScriptCompile Include="client\src\pages\maintenance\Roles.tsx" />
-    <TypeScriptCompile Include="client\src\pages\maintenance\RolesAccess.tsx" />
-    <TypeScriptCompile Include="client\src\pages\maintenance\Sites.tsx" />
-    <TypeScriptCompile Include="client\src\pages\maintenance\Units.tsx" />
-    <TypeScriptCompile Include="client\src\types\developer.ts" />
-    <TypeScriptCompile Include="client\src\types\employees.ts" />
-    <TypeScriptCompile Include="client\src\types\employeesMasterlist.ts" />
-    <TypeScriptCompile Include="client\src\types\role.ts" />
+    <TypeScriptCompile Include="client\src\pages\settings\CompaniesPage.tsx" />
+    <TypeScriptCompile Include="client\src\pages\settings\RolesPage.tsx" />
+    <TypeScriptCompile Include="client\src\pages\settings\SystemModulesPage.tsx" />
+    <TypeScriptCompile Include="client\src\types\company.ts" />
     <TypeScriptCompile Include="client\src\types\navigation.ts" />
-    <TypeScriptCompile Include="client\src\types\sites.tsx" />
-    <TypeScriptCompile Include="client\src\types\systemModule.ts" />
-    <TypeScriptCompile Include="client\src\types\userDevelopers.ts" />
+    <TypeScriptCompile Include="client\src\types\PagedResult.ts" />
+    <TypeScriptCompile Include="client\src\types\role.ts" />
+    <TypeScriptCompile Include="client\src\types\systemmodule.ts" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="client\src\components\modals\" />
+    <Folder Include="client\src\hooks\" />
+    <Folder Include="client\src\pages\dashboard\" />
+    <Folder Include="client\src\pages\employeeMasterlist\" />
+    <Folder Include="DB\Enums\" />
+    <Folder Include="Helper\" />
   </ItemGroup>
 
 </Project>

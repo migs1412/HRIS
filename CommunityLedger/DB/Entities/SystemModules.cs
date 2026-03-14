@@ -15,7 +15,8 @@ namespace CommunityLedger.DB.Entities
         public string? ParentIcon { get; set; }
         public string ModuleLabels { get; set; }
         public bool HasChild { get; set; }
-
+        public bool ForClient { get; set; }
+        public bool ForAdmin { get; set; }
         public virtual ICollection<RoleModule> RoleModules { get; set; } = new List<RoleModule>();
     }
 }

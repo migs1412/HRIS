@@ -1,4 +1,6 @@
-﻿namespace CommunityLedger.DB.Entities
+﻿using Microsoft.AspNetCore.Identity;
+
+namespace CommunityLedger.DB.Entities
 {
     public class RoleClaims
     {

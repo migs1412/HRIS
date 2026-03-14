@@ -1,4 +1,4 @@
-﻿import React, { useState } from "react";
+﻿import React, { useEffect,useState } from "react";
 import { login } from "../../apiClient";
 import { useNavigate } from "react-router-dom";
 
@@ -16,9 +16,9 @@ export default function AdminAuthPage() {
     const [password, setPassword] = useState("");
     const [rememberMe, setRememberMe] = useState(true);
     const [showPassword, setShowPassword] = useState(false);
-
+    const [machineId, setMachineId] = useState("");
     const canSubmit = emailOrUsername.trim().length > 0 && password.length > 0;
-
+   
     async function onSubmit(e: React.FormEvent) {
         e.preventDefault();
         setMsg("");
@@ -28,7 +28,7 @@ export default function AdminAuthPage() {
         try {
             await login(emailOrUsername.trim(), password);
             window.dispatchEvent(new Event("auth-changed"));
-            navigate("/dashboard");
+            navigate("/home");
         } catch (err) {
             setMsgType("error");
             setMsg(getErrorMessage(err));
@@ -36,6 +36,12 @@ export default function AdminAuthPage() {
             setLoading(false);
         }
     }
+    useEffect(() => {
+        fetch("https://localhost:44333/api/auth/machine-id")
+            .then((res) => res.json())
+            .then((data) => setMachineId(data.machineId))
+            .catch(() => { });
+    }, []);
 
     return (
         <div className="min-h-screen w-full bg-slate-100 text-slate-800 relative overflow-hidden">
@@ -215,6 +221,21 @@ export default function AdminAuthPage() {
                                     </div>
                                 </div>
                             </form>
+                            <div className="mt-6 border-t pt-4 text-center">
+                                <div className="text-xs text-slate-500">Machine ID</div>
+
+                                <div className="mt-1 font-mono text-xs text-slate-700 break-all">
+                                    {machineId || "Loading..."}
+                                </div>
+
+                                <button
+                                    type="button"
+                                    onClick={() => navigator.clipboard.writeText(machineId)}
+                                    className="mt-2 text-xs text-blue-600 hover:underline"
+                                >
+                                    Copy Machine ID
+                                </button>
+                            </div>
                         </div>
 
                         <div className="mt-6 text-center text-xs text-slate-500">

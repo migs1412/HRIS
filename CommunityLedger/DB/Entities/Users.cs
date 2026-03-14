@@ -7,10 +7,6 @@ namespace CommunityLedger.DB.Entities
     public class Users : IdentityUser<long>
     {
         // Add UserCategory property to match your database schema
-        [Required]
-        [StringLength(20)]
-        [Column("UserCategory")]
-        public string UserCategory { get; set; } = "User"; // Default value
 
         [Column("IsActive")]
         public bool? IsActive { get; set; } = true;
@@ -48,6 +44,7 @@ namespace CommunityLedger.DB.Entities
 
         [Column("AccessFailedCount")]
         public override int AccessFailedCount { get; set; }
+        public long? CompanyId { get; set; }
 
     }
 }
