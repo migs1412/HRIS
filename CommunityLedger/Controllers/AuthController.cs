@@ -34,34 +34,43 @@ namespace CommunityLedger.Controllers
         [HttpPost("login")]
         public async Task<IActionResult> Login(LoginDto dto)
         {
-            var user = await _userManager.FindByNameAsync(dto.Username);
-            if (user == null) return Unauthorized("Invalid credentials");
-
-            var isValid = await _userManager.CheckPasswordAsync(user, dto.Password);
-            if (!isValid) return Unauthorized("Invalid credentials");
-
-            var accessToken = await GenerateJwtToken(user);
-
-            var ip = HttpContext.Connection.RemoteIpAddress?.ToString();
-            var refreshToken = GenerateRefreshToken(ip);
-            refreshToken.UserId = user.Id;
-
-            context.RefreshTokens.Add(refreshToken);
-            await context.SaveChangesAsync();
-
-            context.AuditLogs.Add(_audit.Create(
-                "Users",
-                user.Id.ToString(),
-                "LOGIN"
-            ));
-
-            await context.SaveChangesAsync();
-
-            return Ok(new
+            try
             {
-                Token = accessToken,
-                RefreshToken = refreshToken.Token
-            });
+                var user = await _userManager.FindByNameAsync(dto.Username);
+                if (user == null) return Unauthorized("Invalid credentials");
+
+                var isValid = await _userManager.CheckPasswordAsync(user, dto.Password);
+                if (!isValid) return Unauthorized("Invalid credentials");
+
+                var accessToken = await GenerateJwtToken(user);
+
+                var ip = HttpContext.Connection.RemoteIpAddress?.ToString();
+                var refreshToken = GenerateRefreshToken(ip);
+                refreshToken.UserId = user.Id;
+
+                context.RefreshTokens.Add(refreshToken);
+                await context.SaveChangesAsync();
+
+                context.AuditLogs.Add(_audit.Create(
+                    "Users",
+                    user.Id.ToString(),
+                    "LOGIN"
+                ));
+
+                await context.SaveChangesAsync();
+
+                return Ok(new
+                {
+                    Token = accessToken,
+                    RefreshToken = refreshToken.Token
+                });
+            }
+            catch (Exception e)
+            {
+
+                throw e;
+            }
+           
         }
 
         private async Task<string> GenerateJwtToken(Users user)

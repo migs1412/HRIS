@@ -10,22 +10,56 @@
 
   <ItemGroup>
     <None Remove="client\src\apiClient.ts" />
+<<<<<<< HEAD
     <None Remove="client\src\api\companiesApi.ts" />
     <None Remove="client\src\api\rolesApi.ts" />
+=======
+    <None Remove="client\src\api\announcementsApi.tsx" />
+    <None Remove="client\src\api\companiesApi.ts" />
+    <None Remove="client\src\api\departmentApi.ts" />
+    <None Remove="client\src\api\employeesApi.ts" />
+    <None Remove="client\src\api\lookupsApi.ts" />
+    <None Remove="client\src\api\positionApi.ts" />
+    <None Remove="client\src\api\rolesApi.ts" />
+    <None Remove="client\src\components\announcement\AnnouncementListModal.tsx" />
+    <None Remove="client\src\components\announcement\AnnouncementModal.tsx" />
+    <None Remove="client\src\components\announcement\AnnouncementTable.tsx" />
+    <None Remove="client\src\components\announcement\AnnouncementWidget.tsx" />
+>>>>>>> 27a06ed (Additional)
     <None Remove="client\src\components\common\Confirm.tsx" />
     <None Remove="client\src\components\common\Pagination.tsx" />
     <None Remove="client\src\components\companies\CompanyFormCard.tsx" />
     <None Remove="client\src\components\companies\CompanyModal.tsx" />
     <None Remove="client\src\components\companies\CompanyTable.tsx" />
+<<<<<<< HEAD
     <None Remove="client\src\components\layout\Layout.tsx" />
     <None Remove="client\src\components\layout\Requests.tsx" />
     <None Remove="client\src\components\layout\Sidebar.tsx" />
+=======
+    <None Remove="client\src\components\department\DepartmentModal.tsx" />
+    <None Remove="client\src\components\department\DepartmentTable.tsx" />
+    <None Remove="client\src\components\employees\EmployeeModal.tsx" />
+    <None Remove="client\src\components\employees\EmployeeTable.tsx" />
+    <None Remove="client\src\components\employees\tabs\EmployeeSchedule.tsx" />
+    <None Remove="client\src\components\employees\tabs\GovernmentInformation.tsx" />
+    <None Remove="client\src\components\employees\tabs\Information.tsx" />
+    <None Remove="client\src\components\layout\Layout.tsx" />
+    <None Remove="client\src\components\layout\Requests.tsx" />
+    <None Remove="client\src\components\layout\Sidebar.tsx" />
+    <None Remove="client\src\components\lookups\LookupModal.tsx" />
+    <None Remove="client\src\components\lookups\LookupTable.tsx" />
+    <None Remove="client\src\components\lookups\LookupTypeList.tsx" />
+    <None Remove="client\src\components\lookups\LookupTypeModal.tsx" />
+    <None Remove="client\src\components\position\PositionModal.tsx" />
+    <None Remove="client\src\components\position\PositionTable.tsx" />
+>>>>>>> 27a06ed (Additional)
     <None Remove="client\src\components\roles\RoleClaimsMatrix.tsx" />
     <None Remove="client\src\components\roles\RoleFormCard.tsx" />
     <None Remove="client\src\components\roles\RoleModal.tsx" />
     <None Remove="client\src\components\roles\RolesTable.tsx" />
     <None Remove="client\src\components\systemmodules\SystemModuleModal.tsx" />
     <None Remove="client\src\components\systemmodules\SystemModulesTable.tsx" />
+<<<<<<< HEAD
     <None Remove="client\src\pages\home\Home.tsx" />
     <None Remove="client\src\pages\login\AuthPage.tsx" />
     <None Remove="client\src\pages\settings\CompaniesPage.tsx" />
@@ -34,6 +68,26 @@
     <None Remove="client\src\types\company.ts" />
     <None Remove="client\src\types\navigation.ts" />
     <None Remove="client\src\types\PagedResult.ts" />
+=======
+    <None Remove="client\src\pages\employees\EmployeesPage.tsx" />
+    <None Remove="client\src\pages\home\Home.tsx" />
+    <None Remove="client\src\pages\login\AuthPage.tsx" />
+    <None Remove="client\src\pages\settings\AnnouncementsPage.tsx" />
+    <None Remove="client\src\pages\settings\CompaniesPage.tsx" />
+    <None Remove="client\src\pages\settings\DepartmentPage.tsx" />
+    <None Remove="client\src\pages\settings\LookupsPage.tsx" />
+    <None Remove="client\src\pages\settings\PositionsPage.tsx" />
+    <None Remove="client\src\pages\settings\RolesPage.tsx" />
+    <None Remove="client\src\pages\settings\SystemModulesPage.tsx" />
+    <None Remove="client\src\types\announcement.ts" />
+    <None Remove="client\src\types\company.ts" />
+    <None Remove="client\src\types\departmentDto.tsx" />
+    <None Remove="client\src\types\employee.ts" />
+    <None Remove="client\src\types\lookup.ts" />
+    <None Remove="client\src\types\navigation.ts" />
+    <None Remove="client\src\types\PagedResult.ts" />
+    <None Remove="client\src\types\position.ts" />
+>>>>>>> 27a06ed (Additional)
     <None Remove="client\src\types\role.ts" />
     <None Remove="client\src\types\systemmodule.ts" />
   </ItemGroup>
@@ -53,23 +107,59 @@
 
   <ItemGroup>
     <TypeScriptCompile Include="client\src\apiClient.ts" />
+<<<<<<< HEAD
     <TypeScriptCompile Include="client\src\api\companiesApi.ts" />
     <TypeScriptCompile Include="client\src\api\rolesApi.ts" />
     <TypeScriptCompile Include="client\src\api\systemModulesApi.ts" />
+=======
+    <TypeScriptCompile Include="client\src\api\announcementsApi.tsx" />
+    <TypeScriptCompile Include="client\src\api\companiesApi.ts" />
+    <TypeScriptCompile Include="client\src\api\departmentApi.ts" />
+    <TypeScriptCompile Include="client\src\api\employeesApi.ts" />
+    <TypeScriptCompile Include="client\src\api\lookupsApi.ts" />
+    <TypeScriptCompile Include="client\src\api\positionApi.ts" />
+    <TypeScriptCompile Include="client\src\api\rolesApi.ts" />
+    <TypeScriptCompile Include="client\src\api\systemModulesApi.ts" />
+    <TypeScriptCompile Include="client\src\components\announcement\AnnouncementListModal.tsx" />
+    <TypeScriptCompile Include="client\src\components\announcement\AnnouncementModal.tsx" />
+    <TypeScriptCompile Include="client\src\components\announcement\AnnouncementTable.tsx" />
+    <TypeScriptCompile Include="client\src\components\announcement\AnnouncementWidget.tsx" />
+>>>>>>> 27a06ed (Additional)
     <TypeScriptCompile Include="client\src\components\common\Confirm.tsx" />
     <TypeScriptCompile Include="client\src\components\common\Pagination.tsx" />
     <TypeScriptCompile Include="client\src\components\companies\CompanyFormCard.tsx" />
     <TypeScriptCompile Include="client\src\components\companies\CompanyModal.tsx" />
     <TypeScriptCompile Include="client\src\components\companies\CompanyTable.tsx" />
+<<<<<<< HEAD
     <TypeScriptCompile Include="client\src\components\layout\Layout.tsx" />
     <TypeScriptCompile Include="client\src\components\layout\Requests.tsx" />
     <TypeScriptCompile Include="client\src\components\layout\Sidebar.tsx" />
+=======
+    <TypeScriptCompile Include="client\src\components\department\DepartmentModal.tsx" />
+    <TypeScriptCompile Include="client\src\components\department\DepartmentTable.tsx" />
+    <TypeScriptCompile Include="client\src\components\employees\EmployeeModal.tsx" />
+    <TypeScriptCompile Include="client\src\components\employees\EmployeeTable.tsx" />
+    <TypeScriptCompile Include="client\src\components\employees\tabs\EmployeeSchedule.tsx" />
+    <TypeScriptCompile Include="client\src\components\employees\tabs\EmploymentDetails.tsx" />
+    <TypeScriptCompile Include="client\src\components\employees\tabs\GovernmentInformation.tsx" />
+    <TypeScriptCompile Include="client\src\components\employees\tabs\Information.tsx" />
+    <TypeScriptCompile Include="client\src\components\layout\Layout.tsx" />
+    <TypeScriptCompile Include="client\src\components\layout\Requests.tsx" />
+    <TypeScriptCompile Include="client\src\components\layout\Sidebar.tsx" />
+    <TypeScriptCompile Include="client\src\components\lookups\LookupModal.tsx" />
+    <TypeScriptCompile Include="client\src\components\lookups\LookupTable.tsx" />
+    <TypeScriptCompile Include="client\src\components\lookups\LookupTypeList.tsx" />
+    <TypeScriptCompile Include="client\src\components\lookups\LookupTypeModal.tsx" />
+    <TypeScriptCompile Include="client\src\components\position\PositionModal.tsx" />
+    <TypeScriptCompile Include="client\src\components\position\PositionTable.tsx" />
+>>>>>>> 27a06ed (Additional)
     <TypeScriptCompile Include="client\src\components\roles\RoleClaimsMatrix.tsx" />
     <TypeScriptCompile Include="client\src\components\roles\RoleFormCard.tsx" />
     <TypeScriptCompile Include="client\src\components\roles\RoleModal.tsx" />
     <TypeScriptCompile Include="client\src\components\roles\RolesTable.tsx" />
     <TypeScriptCompile Include="client\src\components\systemmodules\SystemModuleModal.tsx" />
     <TypeScriptCompile Include="client\src\components\systemmodules\SystemModulesTable.tsx" />
+<<<<<<< HEAD
     <TypeScriptCompile Include="client\src\pages\home\Home.tsx" />
     <TypeScriptCompile Include="client\src\pages\login\AuthPage.tsx" />
     <TypeScriptCompile Include="client\src\pages\settings\CompaniesPage.tsx" />
@@ -78,6 +168,26 @@
     <TypeScriptCompile Include="client\src\types\company.ts" />
     <TypeScriptCompile Include="client\src\types\navigation.ts" />
     <TypeScriptCompile Include="client\src\types\PagedResult.ts" />
+=======
+    <TypeScriptCompile Include="client\src\pages\employees\EmployeesPage.tsx" />
+    <TypeScriptCompile Include="client\src\pages\home\Home.tsx" />
+    <TypeScriptCompile Include="client\src\pages\login\AuthPage.tsx" />
+    <TypeScriptCompile Include="client\src\pages\settings\AnnouncementsPage.tsx" />
+    <TypeScriptCompile Include="client\src\pages\settings\CompaniesPage.tsx" />
+    <TypeScriptCompile Include="client\src\pages\settings\DepartmentPage.tsx" />
+    <TypeScriptCompile Include="client\src\pages\settings\LookupsPage.tsx" />
+    <TypeScriptCompile Include="client\src\pages\settings\PositionsPage.tsx" />
+    <TypeScriptCompile Include="client\src\pages\settings\RolesPage.tsx" />
+    <TypeScriptCompile Include="client\src\pages\settings\SystemModulesPage.tsx" />
+    <TypeScriptCompile Include="client\src\types\announcement.ts" />
+    <TypeScriptCompile Include="client\src\types\company.ts" />
+    <TypeScriptCompile Include="client\src\types\departmentDto.tsx" />
+    <TypeScriptCompile Include="client\src\types\employee.ts" />
+    <TypeScriptCompile Include="client\src\types\lookup.ts" />
+    <TypeScriptCompile Include="client\src\types\navigation.ts" />
+    <TypeScriptCompile Include="client\src\types\PagedResult.ts" />
+    <TypeScriptCompile Include="client\src\types\position.ts" />
+>>>>>>> 27a06ed (Additional)
     <TypeScriptCompile Include="client\src\types\role.ts" />
     <TypeScriptCompile Include="client\src\types\systemmodule.ts" />
   </ItemGroup>
@@ -86,7 +196,10 @@
     <Folder Include="client\src\components\modals\" />
     <Folder Include="client\src\hooks\" />
     <Folder Include="client\src\pages\dashboard\" />
+<<<<<<< HEAD
     <Folder Include="client\src\pages\employeeMasterlist\" />
+=======
+>>>>>>> 27a06ed (Additional)
     <Folder Include="DB\Enums\" />
     <Folder Include="Helper\" />
   </ItemGroup>

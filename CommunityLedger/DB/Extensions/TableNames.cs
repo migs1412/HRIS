@@ -25,6 +25,16 @@ namespace CommunityLedger.DB.Extensions
             builder.Entity<LookupTypes>().ToTable("LookupTypes");
             builder.Entity<AuditLog>().ToTable("AuditLogs");
             builder.Entity<Companies>().ToTable("Companies");
+<<<<<<< HEAD
+=======
+            builder.Entity<Department>().ToTable("Department");
+            builder.Entity<EmployeeInformation>().ToTable("EmployeeInformation");
+            builder.Entity<Announcement>().ToTable("Announcement");
+            builder.Entity<Position>().ToTable("Position");
+            builder.Entity<EmployeeDetails>().ToTable("EmployeeDetails");
+            builder.Entity<EmployeeSchedule>().ToTable("EmployeeSchedule");
+            builder.Entity<EmployeeGovernmentInformation>().ToTable("EmployeeGovernmentInformation");
+>>>>>>> 27a06ed (Additional)
         }
     }
 }

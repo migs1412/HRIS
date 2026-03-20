@@ -28,7 +28,17 @@ namespace CommunityLedger.DB
         public DbSet<RoleClaims> RoleClaims { get; set; }
         public DbSet<AuditLog> AuditLogs { get; set; }
         public DbSet<Companies> Companies { get; set; }
+<<<<<<< HEAD
 
+=======
+        public DbSet<Department> Departments { get; set; }
+        public DbSet<EmployeeInformation> EmployeeInformation { get; set; }
+        public DbSet<Position> Position { get; set; }
+        public DbSet<Announcement> Announcements { get; set; }
+        public DbSet<EmployeeDetails> EmployeeDetails { get; set; }
+        public DbSet<EmployeeSchedule> EmployeeSchedule { get; set; }
+        public DbSet<EmployeeGovernmentInformation> EmployeeGovernmentInformation { get; set; }
+>>>>>>> 27a06ed (Additional)
         protected override void OnModelCreating(ModelBuilder builder)
         {
             base.OnModelCreating(builder);

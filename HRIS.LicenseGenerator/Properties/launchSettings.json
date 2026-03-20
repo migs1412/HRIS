@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "HRIS.LicenseGenerator": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

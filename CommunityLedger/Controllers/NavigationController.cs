@@ -14,12 +14,12 @@ namespace CommunityLedger.Controllers
     public class NavigationController : ControllerBase
     {
         private readonly UserManager<Users> _userManager;
-        private readonly ApplicationDbContext db;
+        private readonly ApplicationDbContext context;
 
-        public NavigationController(UserManager<Users> userManager, ApplicationDbContext db)
+        public NavigationController(UserManager<Users> userManager, ApplicationDbContext context)
         {
             _userManager = userManager;
-            this.db = db;
+            this.context = context;
         }
         [HttpGet]
         public async Task<IActionResult> GetNav()
@@ -39,11 +39,19 @@ namespace CommunityLedger.Controllers
 
                 // if not admin, treat as client
                 var roleModulesQuery =
+<<<<<<< HEAD
                     from rm in db.RoleModule
                     join r in db.Roles on rm.RoleId equals r.Id
                     join m in db.SystemModules on rm.ModuleId equals m.ModuleId
                     join us in db.UserRoles on r.Id equals us.RoleId
                     join u in db.Users on us.UserId equals u.Id
+=======
+                    from rm in context.RoleModule
+                    join r in context.Roles on rm.RoleId equals r.Id
+                    join m in context.SystemModules on rm.ModuleId equals m.ModuleId
+                    join us in context.UserRoles on r.Id equals us.RoleId
+                    join u in context.Users on us.UserId equals u.Id
+>>>>>>> 27a06ed (Additional)
                     where us.UserId == Convert.ToInt64(userId)
                           && userRoles.Contains(r.Name)
                           && m.IsActive

@@ -91,7 +91,11 @@ builder.Services.AddCors(options =>
 builder.Services.AddScoped<SystemIntegrityService>();
 // Swagger
 builder.Services.AddEndpointsApiExplorer();
+<<<<<<< HEAD
 
+=======
+builder.Services.AddHostedService<AnnouncementExpiryService>();
+>>>>>>> 27a06ed (Additional)
 builder.Services.AddSwaggerGen(c =>
 {
     c.SwaggerDoc("v1", new OpenApiInfo { Title = "CommunityLedger API", Version = "v1" });
@@ -144,7 +148,11 @@ try
     app.UseMiddleware<SystemIntegrityMiddleware>();
     app.UseAuthentication();
     app.UseAuthorization();
+<<<<<<< HEAD
 
+=======
+    app.UseStaticFiles();
+>>>>>>> 27a06ed (Additional)
     app.MapControllers();
 
     app.Run();

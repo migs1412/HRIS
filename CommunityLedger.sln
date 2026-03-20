@@ -5,6 +5,8 @@ VisualStudioVersion = 17.13.35931.197
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CommunityLedger", "CommunityLedger\CommunityLedger.csproj", "{929FE436-F897-4AF5-A9D6-DDCD9B20D1CE}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HRIS.LicenseGenerator", "HRIS.LicenseGenerator\HRIS.LicenseGenerator.csproj", "{27A543EE-68B6-4039-84E6-0A5D43607CF7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{929FE436-F897-4AF5-A9D6-DDCD9B20D1CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{929FE436-F897-4AF5-A9D6-DDCD9B20D1CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{929FE436-F897-4AF5-A9D6-DDCD9B20D1CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{27A543EE-68B6-4039-84E6-0A5D43607CF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27A543EE-68B6-4039-84E6-0A5D43607CF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27A543EE-68B6-4039-84E6-0A5D43607CF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27A543EE-68B6-4039-84E6-0A5D43607CF7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

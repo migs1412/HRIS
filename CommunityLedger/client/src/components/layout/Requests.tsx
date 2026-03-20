@@ -16,12 +16,21 @@ export default function TopbarRequestsDropdown() {
     }, []);
 
     const items = [
+<<<<<<< HEAD
         "My Leaves",
         "My Certificate of Attendance",
         "My Schedule Adjustments",
         "My Overtimes",
         "My Undertimes",
         "My Official Businesses",
+=======
+        "Leaves",
+        "Certificate of Attendance",
+        "Schedule Adjustments",
+        "Overtimes",
+        "Undertimes",
+        "Official Businesses",
+>>>>>>> 27a06ed (Additional)
     ];
 
     return (
@@ -31,7 +40,11 @@ export default function TopbarRequestsDropdown() {
                 onClick={() => setOpenMenu((prev) => !prev)}
                 className="flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 shadow-sm transition hover:bg-slate-50"
             >
+<<<<<<< HEAD
                 My Requests
+=======
+                Requests
+>>>>>>> 27a06ed (Additional)
                 <span
                     className={`text-xs transition-transform duration-200 ${openMenu ? "rotate-180" : ""
                         }`}
